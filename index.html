@@ -1,389 +1,169 @@
-# Mmq-Al-anwar
-Web Pondok Pesantren Murottilil Qur'an Al-Anwar
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Pondok Pesantren Murottilil Qur'an Al-Anwar - Desa Kolomayan, Wonodadi, Blitar. Mencetak generasi Qur'ani yang berakhlak mulia." />
-  <title>Pondok Pesantren Murottilil Qur'an Al-Anwar | Kolomayan, Wonodadi, Blitar</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Website resmi Pondok Pesantren dan Madrasah Murottilil Qur'an Al-Anwar Kolomayan. Informasi, berita terkini, program pendidikan, dan pendaftaran santri.">
+<title>Al-Anwar Kolomayan | Pondok Pesantren & MMQ</title>
+<style>
+:root{--green:#0d5c45;--green2:#0a7b59;--cream:#f7f4ea;--gold:#c89b3c;--dark:#17332b;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--dark);background:#fff;line-height:1.6}
+a{text-decoration:none;color:inherit}
+.container{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid #e8e5da}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--green)}
+.logo{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:#fff;font-weight:900;border:3px solid var(--gold)}
+nav{display:flex;gap:22px;align-items:center;font-size:.95rem}
+nav a:hover{color:var(--green2)}
+.menu{display:none;border:0;background:none;font-size:26px}
+.hero{background:linear-gradient(120deg,rgba(13,92,69,.97),rgba(10,123,89,.88)),url('hero.jpg') center/cover; color:#fff;padding:92px 0 82px}
+.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:50px;align-items:center}
+.badge{display:inline-block;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28);padding:7px 13px;border-radius:99px;font-size:.9rem;margin-bottom:18px}
+h1{font-size:clamp(2.2rem,5vw,4.2rem);line-height:1.08;margin-bottom:18px}
+.hero p{font-size:1.1rem;max-width:650px;color:#edf8f3}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:12px 19px;border-radius:10px;font-weight:750}
+.btn-primary{background:var(--gold);color:#172315}
+.btn-light{border:1px solid rgba(255,255,255,.5);color:#fff}
+.hero-card{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);padding:28px;border-radius:20px}
+.hero-card strong{font-size:2rem;display:block}
+section{padding:76px 0}
+.section-head{max-width:700px;margin-bottom:34px}
+.kicker{color:var(--green2);font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:.78rem}
+h2{font-size:clamp(1.8rem,3vw,2.6rem);margin:7px 0 10px}
+.muted{color:#65736e}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{border:1px solid #e7e6df;border-radius:17px;padding:23px;background:#fff;box-shadow:0 7px 24px rgba(22,42,34,.05)}
+.card h3{margin:10px 0 7px}
+.icon{font-size:30px}
+.news{background:var(--cream)}
+.news-card{overflow:hidden;padding:0}
+.news-img{height:165px;background:linear-gradient(135deg,#0d5c45,#8aa77c);display:grid;place-items:center;color:white;font-size:2rem}
+.news-body{padding:22px}
+.news-meta{font-size:.82rem;color:#708078}
+.program{background:#fbfcfa}
+.program .card{border-top:4px solid var(--gold)}
+.cta{background:var(--green);color:#fff;text-align:center}
+.cta p{max-width:650px;margin:0 auto 22px;color:#e7f5ef}
+.form-wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:30px;align-items:start}
+form{display:grid;gap:13px}
+input,select,textarea{width:100%;padding:13px 14px;border:1px solid #d8ddd8;border-radius:10px;font:inherit}
+textarea{min-height:120px;resize:vertical}
+footer{background:#102c24;color:#dcebe5;padding:42px 0}
+.footer-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:30px}
+footer h3{color:#fff;margin-bottom:10px}
+footer a{color:#cce0d8}
+.small{font-size:.88rem;color:#a9c0b7}
+@media(max-width:800px){
+ nav{display:none}.menu{display:block}
+ .hero-grid,.form-wrap,.footer-grid{grid-template-columns:1fr}
+ .cards{grid-template-columns:1fr}
+ .hero{padding:65px 0}
+ section{padding:58px 0}
+}
+</style>
 </head>
 <body>
-  <!-- Navbar -->
-  <header class="header" id="header">
-    <div class="container nav-container">
-      <a href="#beranda" class="logo">
-        <span class="logo-icon">☪</span>
-        <div class="logo-text">
-          <span class="logo-name">Pondok Pesantren Murottilil Qur'an Al-Anwar</span>
-          <span class="logo-sub">Murottilil Qur'an</span>
-        </div>
-      </a>
-      <nav class="nav" id="nav">
-        <a href="#beranda" class="nav-link active">Beranda</a>
-        <a href="#tentang" class="nav-link">Tentang</a>
-        <a href="#program" class="nav-link">Program</a>
-        <a href="#fasilitas" class="nav-link">Fasilitas</a>
-        <a href="#galeri" class="nav-link">Galeri</a>
-        <a href="#pendaftaran" class="nav-link">Pendaftaran</a>
-        <a href="#kontak" class="nav-link">Kontak</a>
-      </nav>
-      <button class="nav-toggle" id="nav-toggle" aria-label="Menu">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </header>
+<header>
+<div class="container nav">
+<a class="brand" href="#home"><span class="logo">A</span><span>Al-Anwar Kolomayan</span></a>
+<nav>
+<a href="#home">Home</a><a href="#berita">Berita</a><a href="#program">Program</a><a href="#pendaftaran">Pendaftaran</a><a href="#kontak">Kontak</a>
+</nav>
+<button class="menu" aria-label="Buka menu" onclick="document.querySelector('nav').style.display=document.querySelector('nav').style.display==='flex'?'none':'flex'">☰</button>
+</div>
+</header>
 
-  <!-- Hero -->
-  <section class="hero" id="beranda">
-    <div class="hero-overlay"></div>
-    <div class="container hero-content">
-      <p class="hero-bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
-      <h1 class="hero-title">Pondok Pesantren<br /><span>Murottilil Qur'an Al-Anwar</span></h1>
-      <p class="hero-location">Desa Kolomayan, Kecamatan Wonodadi, Kabupaten Blitar</p>
-      <p class="hero-desc">Mencetak generasi Qur'an Utsmani yang mampu membaca Al-Qur'an dengan tartil, berakhlak mulia, dan berwawasan luas.</p>
-      <div class="hero-buttons">
-        <a href="#pendaftaran" class="btn btn-primary">Daftar Sekarang</a>
-        <a href="#tentang" class="btn btn-outline">Selengkapnya</a>
-      </div>
-    </div>
-    <div class="hero-wave">
-      <svg viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-        <path d="M0 40C240 80 480 0 720 40C960 80 1200 0 1440 40V80H0V40Z" fill="#f8faf5"/>
-      </svg>
-    </div>
-  </section>
+<main id="home">
+<section class="hero">
+<div class="container hero-grid">
+<div>
+<span class="badge">Pondok Pesantren & Madrasah Murottilil Qur'an</span>
+<h1>Belajar Qur'an, Berilmu, Berakhlak, dan Mengabdi.</h1>
+<p>Portal informasi resmi Al-Anwar Kolomayan untuk mengenal lingkungan pesantren, mengikuti berita terkini, melihat program pendidikan, dan melakukan pendaftaran secara lebih mudah.</p>
+<div class="actions">
+<a class="btn btn-primary" href="#pendaftaran">Daftar Sekarang</a>
+<a class="btn btn-light" href="#berita">Lihat Berita</a>
+</div>
+</div>
+<div class="hero-card">
+<span>Selamat Datang di</span>
+<strong>Al-Anwar Kolomayan</strong>
+<p>Ruang informasi bagi santri, wali santri, calon santri, alumni, dan masyarakat.</p>
+</div>
+</div>
+</section>
 
-  <!-- Tentang -->
-  <section class="section tentang" id="tentang">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-badge">Profil</span>
-        <h2 class="section-title">Tentang Pondok Pesantren</h2>
-        <p class="section-subtitle">Lembaga pendidikan Islam yang fokus pada pembinaan bacaan dan penghafalan Al-Qur'an dengan metode murottil.</p>
-      </div>
-      <div class="tentang-grid">
-        <div class="tentang-text">
-          <h3>Visi</h3>
-          <p>Terwujudnya generasi Qur'an Utsmani yang berakhlak mulia, mampu membaca dan menghafal Al-Qur'an dengan tartil, serta siap berkontribusi di masyarakat.</p>
-          <h3>Misi</h3>
-          <ul class="misi-list">
-            <li>Membimbing santri membaca Al-Qur'an dengan tartil sesuai kaidah tajwid.</li>
-            <li>Menanamkan akhlak mulia berdasarkan nilai-nilai Al-Qur'an dan Sunnah.</li>
-            <li>Mengembangkan program tahfidz dan murottil secara sistematis.</li>
-            <li>Menciptakan lingkungan pesantren yang nyaman, disiplin, dan religius.</li>
-          </ul>
-        </div>
-        <div class="tentang-cards">
-          <div class="info-card">
-            <div class="info-icon">📖</div>
-            <h4>Fokus Murottil</h4>
-            <p>Pembelajaran khusus tartil, tajwid, dan makharijul huruf.</p>
-          </div>
-          <div class="info-card">
-            <div class="info-icon">🕌</div>
-            <h4>Lingkungan Qur'ani</h4>
-            <p>Suasana pesantren yang penuh dengan lantunan ayat suci.</p>
-          </div>
-          <div class="info-card">
-            <div class="info-icon">👨‍🏫</div>
-            <h4>Pengajar Kompeten</h4>
-            <p>Dibimbing ustadz/ustadzah berpengalaman di bidang Al-Qur'an.</p>
-          </div>
-          <div class="info-card">
-            <div class="info-icon">🏠</div>
-            <h4>Asrama Nyaman</h4>
-            <p>Fasilitas asrama yang mendukung kegiatan belajar 24 jam.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+<section>
+<div class="container">
+<div class="section-head"><span class="kicker">Dasbor Utama</span><h2>Semua informasi penting dalam satu tempat</h2><p class="muted">Navigasi sederhana agar pengunjung dapat menemukan informasi yang dibutuhkan dengan cepat, baik melalui HP maupun komputer.</p></div>
+<div class="cards">
+<article class="card"><div class="icon">📰</div><h3>Berita Terkini</h3><p class="muted">Publikasi kegiatan, pengumuman, agenda, dan kabar terbaru pesantren.</p></article>
+<article class="card"><div class="icon">📖</div><h3>Madrasah Murottilil Qur'an</h3><p class="muted">Informasi program pembelajaran Al-Qur'an dan kegiatan pendidikan.</p></article>
+<article class="card"><div class="icon">📝</div><h3>Pendaftaran</h3><p class="muted">Akses informasi persyaratan dan formulir pendaftaran calon santri.</p></article>
+</div>
+</div>
+</section>
 
-  <!-- Program -->
-  <section class="section program" id="program">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-badge">Pendidikan</span>
-        <h2 class="section-title">Program Pendidikan</h2>
-        <p class="section-subtitle">Program unggulan yang dirancang untuk membentuk santri yang mahir Al-Qur'an.</p>
-      </div>
-      <div class="program-grid">
-        <article class="program-card">
-          <div class="program-num">01</div>
-          <h3>Murottil Al-Qur'an</h3>
-          <p>Pembelajaran membaca Al-Qur'an dengan tartil, fokus pada tajwid, makharijul huruf, dan sifatul huruf. Menggunakan metode sorogan dan talaqqi.</p>
-          <ul>
-            <li>Tajwid praktis</li>
-            <li>Latihan tilawah</li>
-            <li>Koreksi bacaan langsung</li>
-          </ul>
-        </article>
-        <article class="program-card featured">
-          <div class="program-badge">Unggulan</div>
-          <div class="program-num">02</div>
-          <h3>Tahfidzul Qur'an</h3>
-          <p>Program menghafal Al-Qur'an secara bertahap dengan target hafalan yang terukur, dilengkapi muroja'ah harian dan setoran rutin.</p>
-          <ul>
-            <li>Target hafalan terstruktur</li>
-            <li>Muroja'ah berkelompok</li>
-            <li>Ujian & sertifikasi</li>
-          </ul>
-        </article>
-        <article class="program-card">
-          <div class="program-num">03</div>
-          <h3>Diniyah & Akhlak</h3>
-          <p>Pembelajaran ilmu agama dasar (fiqih, aqidah, akhlak) serta pembinaan adab dan karakter Qur'ani dalam kehidupan sehari-hari.</p>
-          <ul>
-            <li>Kitab dasar</li>
-            <li>Adab santri</li>
-            <li>Pembinaan karakter</li>
-          </ul>
-        </article>
-      </div>
-    </div>
-  </section>
+<section id="berita" class="news">
+<div class="container">
+<div class="section-head"><span class="kicker">Informasi</span><h2>Berita & Pengumuman Terkini</h2><p class="muted">Bagian ini dapat diperbarui pengelola setiap ada kegiatan atau pengumuman baru.</p></div>
+<div class="cards">
+<article class="card news-card"><div class="news-img">📢</div><div class="news-body"><span class="news-meta">PENGUMUMAN</span><h3>Pendaftaran Santri Baru</h3><p class="muted">Informasi jadwal, persyaratan, dan alur pendaftaran akan ditampilkan di halaman ini.</p></div></article>
+<article class="card news-card"><div class="news-img">📚</div><div class="news-body"><span class="news-meta">KEGIATAN</span><h3>Agenda Pendidikan</h3><p class="muted">Dokumentasi dan kabar kegiatan pendidikan pondok pesantren serta MMQ.</p></div></article>
+<article class="card news-card"><div class="news-img">🌙</div><div class="news-body"><span class="news-meta">KEGIATAN SANTRI</span><h3>Kegiatan Keagamaan</h3><p class="muted">Berita kegiatan keagamaan, pembinaan santri, dan agenda pesantren.</p></div></article>
+</div>
+</div>
+</section>
 
-  <!-- Fasilitas -->
-  <section class="section fasilitas" id="fasilitas">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-badge">Sarana</span>
-        <h2 class="section-title">Fasilitas Pondok</h2>
-        <p class="section-subtitle">Sarana penunjang untuk kenyamanan dan kelancaran proses belajar santri.</p>
-      </div>
-      <div class="fasilitas-grid">
-        <div class="fasilitas-item">
-          <span class="fasilitas-icon">🕌</span>
-          <h4>Masjid / Musholla</h4>
-          <p>Tempat ibadah dan kegiatan mengaji bersama.</p>
-        </div>
-        <div class="fasilitas-item">
-          <span class="fasilitas-icon">🛏️</span>
-          <h4>Asrama Santri</h4>
-          <p>Kamar asrama yang bersih dan terawat.</p>
-        </div>
-        <div class="fasilitas-item">
-          <span class="fasilitas-icon">📚</span>
-          <h4>Ruang Belajar</h4>
-          <p>Kelas yang nyaman untuk proses pembelajaran.</p>
-        </div>
-        <div class="fasilitas-item">
-          <span class="fasilitas-icon">🍽️</span>
-          <h4>Dapur & Makan</h4>
-          <p>Penyediaan makan 3x sehari untuk santri.</p>
-        </div>
-        <div class="fasilitas-item">
-          <span class="fasilitas-icon">🚿</span>
-          <h4>Kamar Mandi</h4>
-          <p>Fasilitas MCK yang memadai dan bersih.</p>
-        </div>
-        <div class="fasilitas-item">
-          <span class="fasilitas-icon">🌳</span>
-          <h4>Area Terbuka</h4>
-          <p>Halaman untuk kegiatan outdoor dan olahraga.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+<section id="program" class="program">
+<div class="container">
+<div class="section-head"><span class="kicker">Pendidikan</span><h2>Program Pondok & MMQ</h2></div>
+<div class="cards">
+<div class="card"><h3>Madrasah Murottilil Qur'an</h3><p class="muted">Program pembelajaran Al-Qur'an dengan fokus pada bacaan, kelancaran, adab, dan pembiasaan.</p></div>
+<div class="card"><h3>Pendidikan Pesantren</h3><p class="muted">Pembinaan ilmu agama, akhlak, kedisiplinan, kemandirian, dan kehidupan bersama di lingkungan pesantren.</p></div>
+<div class="card"><h3>Kegiatan Santri</h3><p class="muted">Kegiatan akademik, keagamaan, sosial, dan pengembangan potensi santri.</p></div>
+</div>
+</div>
+</section>
 
-  <!-- Galeri -->
-  <section class="section galeri" id="galeri">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-badge">Dokumentasi</span>
-        <h2 class="section-title">Galeri Kegiatan</h2>
-        <p class="section-subtitle">Cuplikan kegiatan santri di Pondok Pesantren Al-Anwar.</p>
-      </div>
-      <div class="galeri-grid">
-        <div class="galeri-item">
-          <div class="galeri-placeholder">
-            <span>📖</span>
-            <p>Kegiatan Mengaji</p>
-          </div>
-        </div>
-        <div class="galeri-item">
-          <div class="galeri-placeholder">
-            <span>🕌</span>
-            <p>Sholat Berjamaah</p>
-          </div>
-        </div>
-        <div class="galeri-item">
-          <div class="galeri-placeholder">
-            <span>🎓</span>
-            <p>Wisuda / Khataman</p>
-          </div>
-        </div>
-        <div class="galeri-item">
-          <div class="galeri-placeholder">
-            <span>🤝</span>
-            <p>Kegiatan Sosial</p>
-          </div>
-        </div>
-        <div class="galeri-item">
-          <div class="galeri-placeholder">
-            <span>🏕️</span>
-            <p>Outbond Santri</p>
-          </div>
-        </div>
-        <div class="galeri-item">
-          <div class="galeri-placeholder">
-            <span>📚</span>
-            <p>Belajar Bersama</p>
-          </div>
-        </div>
-      </div>
-      <p class="galeri-note">* Ganti placeholder dengan foto kegiatan asli pondok.</p>
-    </div>
-  </section>
+<section id="pendaftaran">
+<div class="container form-wrap">
+<div>
+<span class="kicker">Penerimaan Santri</span><h2>Pendaftaran Pondok Pesantren / MMQ</h2>
+<p class="muted">Isi formulir minat pendaftaran berikut. Untuk produksi, formulir ini dapat dihubungkan ke Google Forms, WhatsApp admin, atau sistem pendaftaran online pesantren.</p>
+<div class="actions"><a class="btn btn-primary" href="#kontak">Hubungi Admin</a></div>
+</div>
+<form onsubmit="event.preventDefault(); alert('Terima kasih. Formulir demo berhasil diisi. Silakan hubungkan formulir ini ke sistem pendaftaran resmi.');">
+<input required placeholder="Nama lengkap calon santri">
+<input required placeholder="Nama orang tua / wali">
+<select required><option value="">Pilih program</option><option>Pondok Pesantren</option><option>Madrasah Murottilil Qur'an</option></select>
+<input type="tel" required placeholder="Nomor WhatsApp">
+<textarea placeholder="Keterangan / pertanyaan"></textarea>
+<button class="btn btn-primary" type="submit">Kirim Minat Pendaftaran</button>
+</form>
+</div>
+</section>
 
-  <!-- Pendaftaran -->
-  <section class="section pendaftaran" id="pendaftaran">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-badge">Bergabung</span>
-        <h2 class="section-title">Pendaftaran Santri Baru</h2>
-        <p class="section-subtitle">Mari bergabung bersama kami untuk mendalami Al-Qur'an.</p>
-      </div>
-      <div class="pendaftaran-grid">
-        <div class="syarat-box">
-          <h3>Syarat Pendaftaran</h3>
-          <ol>
-            <li>Mengisi formulir pendaftaran.</li>
-            <li>Fotokopi Kartu Keluarga & Akta Kelahiran.</li>
-            <li>Fotokopi KTP orang tua / wali.</li>
-            <li>Pas foto 3x4 (4 lembar).</li>
-            <li>Surat keterangan sehat dari dokter.</li>
-            <li>Bersedia mengikuti peraturan pondok.</li>
-          </ol>
-          <h3>Alur Pendaftaran</h3>
-          <ol>
-            <li>Hubungi panitia / datang ke pondok.</li>
-            <li>Isi formulir & lengkapi berkas.</li>
-            <li>Tes baca Al-Qur'an (jika diperlukan).</li>
-            <li>Pembayaran administrasi awal.</li>
-            <li>Konfirmasi penerimaan.</li>
-          </ol>
-        </div>
-        <form class="form-box" id="form-daftar" onsubmit="return handleSubmit(event)">
-          <h3>Formulir Minat</h3>
-          <div class="form-group">
-            <label for="nama">Nama Lengkap</label>
-            <input type="text" id="nama" name="nama" required placeholder="Nama santri" />
-          </div>
-          <div class="form-group">
-            <label for="usia">Usia / Kelas</label>
-            <input type="text" id="usia" name="usia" required placeholder="Contoh: 12 tahun / Kelas 6 SD" />
-          </div>
-          <div class="form-group">
-            <label for="wali">Nama Wali</label>
-            <input type="text" id="wali" name="wali" required placeholder="Nama orang tua / wali" />
-          </div>
-          <div class="form-group">
-            <label for="telepon">No. WhatsApp</label>
-            <input type="tel" id="telepon" name="telepon" required placeholder="08xxxxxxxxxx" />
-          </div>
-          <div class="form-group">
-            <label for="pesan">Pesan (opsional)</label>
-            <textarea id="pesan" name="pesan" rows="3" placeholder="Tulis pertanyaan atau keterangan tambahan"></textarea>
-          </div>
-          <button type="submit" class="btn btn-primary btn-full">Kirim Minat Pendaftaran</button>
-          <p class="form-note">Form ini mengarahkan ke WhatsApp panitia untuk konfirmasi lebih lanjut.</p>
-        </form>
-      </div>
-    </div>
-  </section>
+<section id="kontak" class="cta">
+<div class="container">
+<h2>Al-Anwar Kolomayan</h2>
+<p>Website resmi informasi pesantren yang sederhana, cepat, dan mudah diakses oleh calon santri serta masyarakat.</p>
+<a class="btn btn-primary" href="https://alanwarkolomayan.com">alanwarkolomayan.com</a>
+</div>
+</section>
+</main>
 
-  <!-- Kontak -->
-  <section class="section kontak" id="kontak">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-badge">Hubungi Kami</span>
-        <h2 class="section-title">Kontak & Lokasi</h2>
-      </div>
-      <div class="kontak-grid">
-        <div class="kontak-info">
-          <div class="kontak-item">
-            <span class="kontak-icon">📍</span>
-            <div>
-              <h4>Alamat</h4>
-              <p>Desa Kolomayan, Kecamatan Wonodadi,<br />Kabupaten Blitar, Jawa Timur</p>
-            </div>
-          </div>
-          <div class="kontak-item">
-            <span class="kontak-icon">📞</span>
-            <div>
-              <h4>Telepon / WhatsApp</h4>
-              <p><a href="https://wa.me/6285235131224" target="_blank" rel="noopener">+62 852-3513-1224</a><br /><small>(Ganti dengan nomor resmi pondok)</small></p>
-            </div>
-          </div>
-          <div class="kontak-item">
-            <span class="kontak-icon">✉️</span>
-            <div>
-              <h4>Email</h4>
-              <p><a href="mailto:info@alanwar-kolomayan.sch.id">info@alanwar-kolomayan.sch.id</a></p>
-            </div>
-          </div>
-          <div class="kontak-item">
-            <span class="kontak-icon">🕐</span>
-            <div>
-              <h4>Jam Kunjungan</h4>
-              <p>Setiap hari, 08.00 – 16.00 WIB<br />(Diharapkan konfirmasi terlebih dahulu)</p>
-            </div>
-          </div>
-        </div>
-        <div class="kontak-map">
-          <div class="map-placeholder">
-            <p>🗺️</p>
-            <p>Peta Lokasi</p>
-            <p class="map-hint">Sisipkan Google Maps embed di sini<br />untuk Desa Kolomayan, Wonodadi, Blitar</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container footer-content">
-      <div class="footer-brand">
-        <div class="logo">
-          <span class="logo-icon">☪</span>
-          <div class="logo-text">
-            <span class="logo-name">Al-Anwar</span>
-            <span class="logo-sub">Murottilil Qur'an</span>
-          </div>
-        </div>
-        <p>Pondok Pesantren Murottilil Qur'an Al-Anwar<br />Desa Kolomayan, Wonodadi, Blitar</p>
-      </div>
-      <div class="footer-links">
-        <h4>Menu</h4>
-        <a href="#beranda">Beranda</a>
-        <a href="#tentang">Tentang</a>
-        <a href="#program">Program</a>
-        <a href="#pendaftaran">Pendaftaran</a>
-        <a href="#kontak">Kontak</a>
-      </div>
-      <div class="footer-links">
-        <h4>Media Sosial</h4>
-        <a href="#" target="_blank">Facebook</a>
-        <a href="#" target="_blank">Instagram</a>
-        <a href="#" target="_blank">YouTube</a>
-        <a href="#" target="_blank">WhatsApp Channel</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <div class="container">
-        <p>&copy; 2025 Pondok Pesantren Murottilil Qur'an Al-Anwar. Semua hak dilindungi.</p>
-        <p class="footer-quote">"Sebaik-baik kalian adalah yang mempelajari Al-Qur'an dan mengajarkannya." — HR. Bukhari</p>
-      </div>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
+<footer>
+<div class="container footer-grid">
+<div><h3>Al-Anwar Kolomayan</h3><p class="small">Pondok Pesantren & Madrasah Murottilil Qur'an.</p></div>
+<div><h3>Menu</h3><p><a href="#home">Home</a><br><a href="#berita">Berita</a><br><a href="#program">Program</a><br><a href="#pendaftaran">Pendaftaran</a></p></div>
+<div><h3>Kontak</h3><p class="small">Tambahkan alamat, nomor WhatsApp, email, dan media sosial resmi di bagian ini.</p></div>
+</div>
+<div class="container small" style="margin-top:30px">© 2026 Al-Anwar Kolomayan. Semua hak dilindungi.</div>
+</footer>
 </body>
 </html>
