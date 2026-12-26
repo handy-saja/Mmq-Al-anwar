@@ -37,7 +37,7 @@ registrationForm?.addEventListener('submit', (event) => {
     'Terima kasih.'
   ].join('\n');
 
-  const whatsappUrl = `https://wa.me/6281252529820?text=${encodeURIComponent(message)}`;
+  const whatsappUrl = `https://wa.me/6285235131224?text=${encodeURIComponent(message)}`;
   const status = document.getElementById('formStatus');
   status.textContent = 'WhatsApp sedang dibuka. Periksa kembali pesan pendaftaran sebelum menekan tombol kirim.';
   window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
